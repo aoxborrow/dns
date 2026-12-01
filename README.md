@@ -1,6 +1,6 @@
 # @aoxborrow/dns
 
-[![npm version](https://img.shields.io/npm/v/@aoxborrow/dns/beta.svg)](https://www.npmjs.com/package/@aoxborrow/dns)
+[![npm version](https://img.shields.io/npm/v/@aoxborrow/dns.svg)](https://www.npmjs.com/package/@aoxborrow/dns)
 [![Test](https://github.com/aoxborrow/dns/actions/workflows/test.yml/badge.svg)](https://github.com/aoxborrow/dns/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D22-brightgreen.svg)](https://nodejs.org)
@@ -19,7 +19,7 @@
 
 This library is extracted from [dns.tools](https://dns.tools). Check out our [DNS API](https://dns.tools/docs#dns) if you need a hosted version of it.
 
-**Status:** `1.0.0-beta.1`, on npm's `beta` tag. It replaces `@aoxborrow/dns-client` 0.x and
+**Status:** stable since 1.0.0. It replaces `@aoxborrow/dns-client` 0.x and
 is not compatible with it; see [UPGRADING.md](UPGRADING.md).
 
 - [Install](#install)
@@ -37,7 +37,7 @@ is not compatible with it; see [UPGRADING.md](UPGRADING.md).
 ## Install
 
 ```bash
-npm install @aoxborrow/dns@beta
+npm install @aoxborrow/dns
 ```
 
 ES modules with type declarations. Node 22 or later; `require()` from CommonJS works on Node

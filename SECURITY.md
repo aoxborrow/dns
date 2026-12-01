@@ -22,5 +22,4 @@ do to it is in scope, for example:
 
 ## Supported versions
 
-Fixes go into the latest release. During the 1.0 beta that is the newest
-`1.0.0-beta` version.
+Fixes go into the latest release, the newest 1.x version on npm's `latest` tag.
