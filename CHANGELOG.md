@@ -3,7 +3,9 @@
 Every release of `@aoxborrow/dns`. Releases before 1.0 were published as
 `@aoxborrow/dns-client`; [UPGRADING.md](UPGRADING.md) covers the move from 0.x.
 
-## Unreleased
+## 1.0.0
+
+The stable release of the 1.0.0-beta.1 API, on npm's `latest` tag. One fix since the beta:
 
 - A record whose `ttl` is `null` is refused with an `invalid-ttl` problem again, by
   `parseRecord`, `canonicalRecord`, `findRepeatedRecords` and `diffRecords`, instead of being

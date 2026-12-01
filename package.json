@@ -1,6 +1,6 @@
 {
   "name": "@aoxborrow/dns",
-  "version": "1.0.0-beta.1",
+  "version": "1.0.0",
   "description": "DNS client for TypeScript with no dependencies: wire codec, typed records, resolvers, record validation and DNSSEC validation",
   "author": "Aaron Oxborrow <aaron@oxborrow.com>",
   "license": "MIT",

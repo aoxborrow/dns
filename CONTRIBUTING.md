@@ -235,8 +235,10 @@ already on npm runs the checks and skips the publish.
 
 1. Add the version's section to `CHANGELOG.md`, and bump `version` in `package.json`.
 2. Commit, then `git tag v<version> && git push origin v<version>`.
-3. A GitHub release can follow: `gh release create v<version> --generate-notes`, with
-   `--prerelease` for a beta.
+3. The workflow does not create a GitHub release. One can follow:
+   `gh release create v<version> --generate-notes`, with `--prerelease` only for a beta.
+4. After a stable release, point `beta` at it so `@beta` never lags `latest`:
+   `npm dist-tag add @aoxborrow/dns@<version> beta`. The next prerelease moves it on.
 
 A broken release is deprecated, not unpublished:
 `npm deprecate @aoxborrow/dns@<version> "<why, and which version to use>"`.
